@@ -431,9 +431,9 @@ ul.types { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 
 <script>
 /* ---------- Réglages ---------- */
-var DEBUT = [2027, 2, 8];          // jour 1 (estimé, à confirmer)
+var DEBUT = [2026, 12, 24];          // jour 1 (estimé, à confirmer)
 var NB = 30;
-var PROTO = true;                  // aperçu activé tant que Ramadan n'a pas commencé
+var PROTO = false;                  // aperçu activé tant que Ramadan n'a pas commencé
 
 /* ---------- Contenus (exemples à faire relire, tout contenu religieux doit être sourcé) ---------- */
 var TYPES = {
@@ -509,7 +509,7 @@ Tout au long de cette journée, essayons de préserver nos paroles, d'éviter le
         liste: PROPHETES,
         reponse: "Ibrahim",
         explication: "Ibrahim a demandé à voir comment Allah redonne la vie aux morts. Allah lui a montré un signe avec quatre oiseaux.",
-        source: "Coran, Sourate 2 (Al-Baqara), Verset 260 : « وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ٢٦٠ \nEt quand Abraham dit : 'Seigneur ! Montre-moi comment Tu ressuscites les morts', Allah dit : 'Ne crois-tu pas encore ?' 'Si !'' dit Abraham; 'mais que mon cœur soit rassuré'. 'Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu’Allah est Puissant et Sage. »"
+        source: "Coran, Sourate 2 (Al-Baqara), Verset 260 : « وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ٢٦٠ \nEt quand Abraham dit : 'Seigneur ! Montre-moi comment Tu ressuscites les morts', Allah dit : 'Ne crois-tu pas encore ?' 'Si !'' dit Abraham; 'mais que mon cœur soit rassuré'. 'Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu’Allah est Puissant et Sage. »"
       },
       {
         question: "J'ai demandé à Allah de me permettre de comprendre le langage d'une créature particulièrement petite. Cette demande m'a permis de découvrir une scène étonnante avec mon armée. Qui suis-je ?",
@@ -662,7 +662,7 @@ Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nou
         question: "Quel prophète est mentionné nommément le plus grand nombre de fois dans le Coran ?",
         choix: ["Moussa (Moïse)", "Ibrahim (Abraham)", "Muhammad (ﷺ)"],
         reponse: 0,
-        explication: "Le prophète Moussa (paix sur lui) est cité 136 fois par son nom dans le Coran.",
+        explication: "Le prophète Moussa (Moïse, paix sur lui) est cité 136 fois par son nom dans le Coran.",
         source: "Coran (indexation des occurrences prophétiques, notamment sourates 2, 7, 20 et 28)"
       }
     ]
@@ -820,7 +820,7 @@ function auj() {
 function jourReel() { return Math.round((auj() - Date.UTC(DEBUT[0], DEBUT[1] - 1, DEBUT[2])) / 86400000) + 1; }
 
 /* ---------- État (en mémoire seulement, rien n'est enregistré) ---------- */
-var etat = { tab: "aujourdhui", apercu: true, jourApercu: 30, sel: null, reponses: {} };
+var etat = { tab: "aujourdhui", apercu: false, jourApercu: 30, sel: null, reponses: {} };
 function jour() { return etat.apercu ? etat.jourApercu : jourReel(); }
 function jourMax() { return Math.min(jour(), NB); }
 
