@@ -407,6 +407,9 @@ ul.types { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .cpt-lune { width: 22px; height: 22px; display: block; }
 .cpt-s { font-weight: 800; }
 .cpt-n2 { margin-top: 6px !important; font-size: 13px; color: var(--muted); }
+.liste { width: 100%; margin-top: 16px; font: inherit; font-weight: 700; color: var(--paper-ink, var(--ink)); background: var(--paper); border: 0; border-radius: 16px; box-shadow: var(--soft); padding: 12px 14px; }
+.liste.ok { background: var(--ok); } .liste.ko { background: var(--ko); }
+.liste:disabled { opacity: 1; }
 </style>
 </head>
 <body>
@@ -440,7 +443,7 @@ var TYPES = {
   pratique:  { nom: "Bonne pratique" },
   quiz:      { nom: "Mini-quiz" }
 };
-var CONTENUS = {
+var PROPHETES = ["Adam", "Nouh", "Ibrahim", "Ismaïl", "Yaqub", "Youssouf", "Chou'ayb", "Moussa", "Haroun", "Daoud", "Soulayman", "Ilyas", "Younes", "Yahya", "Issa"];var CONTENUS = {
 
   1: {
     type: "reflexion",
@@ -460,14 +463,17 @@ Pour guider cette réflexion, voici trois questions simples à se poser :
     titre: "Apprendre cinq noms d'Allah",
     texte: `Les beaux noms d'Allah (*Asma al-Husna*) nous permettent de mieux Le connaître à travers Ses attributs et Ses qualités. Découvrir cinq noms liés à la miséricorde, à l'amour, au pardon et à la générosité est une belle manière de commencer le Ramadan en nourrissant notre foi.
 
-- **Ar-Rahman** (Le Tout-Miséricordieux) : désigne une miséricorde vaste, infinie et globale, qui englobe toute la création sans distinction.
-- **Ar-Rahim** (Le Très-Miséricordieux) : une miséricorde particulière et durable envers ceux qui font effort de se rapprocher de Dieu.
-- **Al-Karim** (Le Généreux, Le Noble) : Celui qui accorde Ses bienfaits avec noblesse et sans compter.
-- **Al-Wadud** (Le Très-Aimant) : un amour profond et constant envers les serviteurs sincères.
-- **Al-Ghafur** (Le Tout-Pardonnant) : Celui qui efface les mauvaises actions et pardonne les péchés.
+- **Ar-Rahman (الرحمن)** (Le Tout-Miséricordieux) : désigne une miséricorde vaste, infinie et globale, qui englobe toute la création sans distinction.
+- **Ar-Rahim (الرحيم)** (Le Très-Miséricordieux) : une miséricorde particulière et durable envers ceux qui font effort de se rapprocher de Dieu.
+- **Al-Karim (الكريم)** (Le Généreux, Le Noble) : Celui qui accorde Ses bienfaits avec noblesse et sans compter.
+- **Al-Wadud (الْوَدُودُ)** (Le Très-Aimant) : un amour profond et constant envers les serviteurs sincères.
+- **Al-Ghafur (الْغَفُورُ)** (Le Tout-Pardonnant) : Celui qui efface les mauvaises actions et pardonne les péchés.
+
+
+
 
 **Réflexion du jour :** Choisis l'un de ces cinq noms qui résonne le plus avec ton état d'esprit aujourd'hui et essaie d'en refléter un peu autour de toi (par une parole douce, un pardon ou un geste généreux).`,
-source:" 'La signification du nom d'Allah ''Ar-Rahman'' '' par l'équipe Al-Bayyinah ; 'La compréhension des beaux noms d'Allah' par Shaykh 'Abd Ar-Razzâq ibn 'Abd Al-Muhsin Al-Badr"},
+source:"Titre : La signification du nom d'Allah Ar-Rahman ; Auteur : l'équipe Al-Bayyinah - Titre : La compréhension des beaux noms d'Allah ; Auteur : Shaykh 'Abd Ar-Razzâq ibn 'Abd Al-Muhsin Al-Badr"},
 
   3: {
     type: "action",
@@ -491,61 +497,54 @@ Tout au long de cette journée, essayons de préserver nos paroles, d'éviter le
     type: "quiz",
     titre: "Les prophètes",
     questions: [
-      // --- Les prophètes en général ---
       {
-        question: "Quel était le message central commun à tous les prophètes envoyés par Dieu ?",
-        choix: ["L'unicité de Dieu (le Tawhid) et le refus de l'association (shirk)", "La transmission d'un livre écrit identique pour chaque nation", "L'instauration du jeûne et du pèlerinage sous la même forme"],
-        reponse: 0,
-        explication: "Tous les prophètes ont appelé leur peuple à adorer Dieu seul sans rien Lui associer et à agir avec droiture.",
-        source: "Coran, sourate 16 (An-Nahl), verset 36"
-      },
-
-      // --- Prophète Muhammad (paix et salut sur lui) ---
-      {
-        question: "Comment s'appelle l'émigration du Prophète Muhammad (paix et salut sur lui) de La Mecque vers Médine en 622 ?",
-        choix: ["L'Isra", "L'Hégire (Al-Hijra)", "Le Mi'raj"],
-        reponse: 1,
-        explication: "L'Hégire marque le début du calendrier musulman (hégirien) et la fondation de la première communauté à Médine.",
-        source: "Sira (biographie prophétique) et histoire de l'hégire (622)"
+        question: "Je suis né alors que mon père était très âgé et que ma mère était considérée comme stérile. Ma naissance fut annoncée comme une bonne nouvelle par les anges. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Yahya",
+        explication: "Yahya est le fils du prophète Zakariyya, dont l'épouse était considérée comme stérile. Sa naissance lui a été annoncée comme une bonne nouvelle.",
+        source: "Coran, Sourate 19 (Maryam), Versets 7 à 9"
       },
       {
-        question: "Quelle sourate du Coran porte le nom du Prophète Muhammad (paix et salut sur lui) ?",
-        choix: ["La sourate 47", "La sourate 12", "La sourate 36"],
-        reponse: 0,
-        explication: "La sourate 47 s'intitule « Muhammad ».",
-        source: "Coran, sourate 47 (Muhammad)"
-      },
-
-      // --- Prophète Ibrahim / Abraham (paix sur lui) ---
-      {
-        question: "Quel titre particulier est donné au prophète Ibrahim (Abraham) dans le Coran ?",
-        choix: ["L'interlocuteur de Dieu", "L'ami intime de Dieu", "L'esprit de Dieu"],
-        reponse: 1,
-        explication: "Dieu le désigne comme Son ami intime (Khalil) en raison de sa foi inébranlable et de sa soumission totale.",
-        source: "Coran, sourate 4 (An-Nisa), verset 125"
+        question: "J'ai demandé à Allah de me montrer comment Il redonne la vie aux morts. J'ai ensuite assisté à un signe impliquant quatre oiseaux. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Ibrahim",
+        explication: "Ibrahim a demandé à voir comment Allah redonne la vie aux morts. Allah lui a montré un signe avec quatre oiseaux.",
+        source: "Coran, Sourate 2 (Al-Baqara), Verset 260 : « وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ٢٦٠ \nEt quand Abraham dit : 'Seigneur ! Montre-moi comment Tu ressuscites les morts', Allah dit : 'Ne crois-tu pas encore ?' 'Si !'' dit Abraham; 'mais que mon cœur soit rassuré'. 'Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu’Allah est Puissant et Sage. »"
       },
       {
-        question: "Avec lequel de ses fils le prophète Ibrahim a-t-il élevé les fondations de la Kaaba à La Mecque ?",
-        choix: ["Ishaq (Isaac)", "Ismaïl (Ismaël)", "Yaqub (Jacob)"],
-        reponse: 1,
-        explication: "Ibrahim et son fils Ismaïl ont bâti ensemble la Kaaba comme premier sanctuaire dédié à l'adoration du Dieu Unique.",
-        source: "Coran, sourate 2 (Al-Baqara), verset 127"
-      },
-
-      // --- Prophète Yusuf / Joseph (paix sur lui) ---
-      {
-        question: "Quelle particularité possède la sourate 12, intitulée « Yusuf » (Joseph) ?",
-        choix: ["C'est la plus courte du Coran", "Elle raconte toute son histoire en un seul récit continu", "Elle ne contient pas le nom de Dieu"],
-        reponse: 1,
-        explication: "Contrairement aux autres récits prophétiques répartis dans plusieurs sourates, l'histoire de Yusuf est racontée d'un seul tenant.",
-        source: "Coran, sourate 12 (Yusuf), versets 1 à 111"
+        question: "J'ai demandé à Allah de me permettre de comprendre le langage d'une créature particulièrement petite. Cette demande m'a permis de découvrir une scène étonnante avec mon armée. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Soulayman",
+        explication: "Soulayman comprenait le langage des animaux. Il a entendu une fourmi avertir les siennes au passage de son armée.",
+        source: "Coran, sourate 27 (An-Naml), versets 18 et 19"
       },
       {
-        question: "Quel don particulier Dieu avait-il accordé au prophète Yusuf ?",
-        choix: ["L'interprétation des rêves", "La maîtrise du fer", "Le langage des oiseaux"],
-        reponse: 0,
-        explication: "Dieu lui avait enseigné l'interprétation des rêves, ce qui lui a notamment permis d'expliquer le songe du roi d'Égypte et de sauver le pays de la famine.",
-        source: "Coran, sourate 12 (Yusuf), versets 21 et 43-49"
+        question: "J'ai été envoyé à un peuple qui avait l'habitude de frauder dans ses mesures et ses pesées. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Chou'ayb",
+        explication: "Chou'ayb a été envoyé au peuple de Madian, qu'il a appelé à adorer Allah seul et à être honnête dans les mesures et les pesées.",
+        source: "Coran, sourate 11 (Hud), versets 84 et 85"
+      },
+      {
+        question: "J'ai reçu la mission de rappeler à mon peuple de ne pas adorer une divinité appelée Ba'l. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Ilyas",
+        explication: "Ilyas a appelé son peuple à délaisser Ba'l pour n'adorer qu'Allah, le meilleur des créateurs.",
+        source: "Coran, sourate 37 (As-Saffat), versets 123 à 126"
+      },
+      {
+        question: "Mon père m'a confié un rêve alors que j'étais encore jeune. Des années plus tard, j'ai compris que ce rêve annonçait des événements importants de ma vie. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Youssouf",
+        explication: "Youssouf a raconté son rêve à son père Yaqub quand il était enfant. Des années plus tard, ce rêve s'est réalisé.",
+        source: "Coran, sourate 12 (Yusuf), versets 4 à 6 et 100"
+      },
+      {
+        question: "J'ai demandé à Allah de me donner un frère pour m'assister dans ma mission. Qui suis-je ?",
+        liste: PROPHETES,
+        reponse: "Moussa",
+        explication: "Moussa a demandé à Allah de lui donner son frère Haroun comme assistant dans sa mission.",
+        source: "Coran, sourate 20 (Ta-Ha), versets 29 à 32"
       }
     ]
   },
@@ -553,17 +552,19 @@ Tout au long de cette journée, essayons de préserver nos paroles, d'éviter le
   6: {
     type: "saviez",
     titre: "Comprendre Al-Fatiha",
-    texte: `Lis la traduction et l'explication (Tafsir) de la sourate Al-Fatiha. Tu la récites à chaque prière : mieux en comprendre le sens aide à la méditer pendant que tu pries.`,
+    texte: `Lis la traduction et l'explication (Tafsir) de la Sourate Al-Fatiha. Tu la récites à chaque prière : mieux en comprendre le sens aide à la méditer pendant que tu pries.`,
     lien: { url: "https://www.youtube.com/watch?v=23omWACNS3M&t=472s", texte: "Apprendre et comprendre Sourate Al-Fatiha en vidéo" },
-    source: "Coran, sourate 1 (Al-Fatiha)"
+    source: "Coran, Sourate 1 (Al-Fatiha)"
   },
 
   7: {
     type: "action",
     titre: "Prendre des nouvelles d'un proche malade",
-    texte: `Si tu en as la possibilité, prends des nouvelles d'une personne malade ou isolée. Une visite, un appel ou un simple message peuvent apporter beaucoup de réconfort.
+    texte: `Dans notre entourage, certaines personnes traversent des moments que l'on ne voit pas toujours. Une maladie, une solitude, une période difficile…
 
-Et si tu es toi-même malade ou en difficulté, rappelle-toi que prendre soin de toi fait aussi partie du chemin. Tu peux également faire une invocation pour les personnes éprouvées.
+Un petit signe d'attention peut alors avoir une grande valeur. Et parfois, même lorsque l'on ne peut pas être présent, une invocation sincère reste une belle manière de témoigner son affection.
+
+Qu'Allah soulage les personnes éprouvées et accorde à chacun douceur et apaisement.
 
 Si tu souhaites aller plus loin, l'association Ziyara Project accompagne les personnes malades isolées.`,
     lien: { url: "https://ziyara-project.com", texte: "Découvrir Ziyara Project" },
@@ -575,24 +576,29 @@ Si tu souhaites aller plus loin, l'association Ziyara Project accompagne les per
   8: {
     type: "reflexion",
     titre: "Dix bienfaits à remercier",
-    texte: `Prends quelques instants pour noter dix bienfaits de ton quotidien pour lesquels tu souhaites remercier Allah (*Al-Hamdoulillah*). Ne pense pas uniquement aux grandes choses : la santé, un toit, une personne chère, un moment de tranquillité ou même un simple sourire.
+    texte: `Il y a des jours où l'on attend de grandes choses pour être heureux alors que de nombreux bienfaits sont déjà présents dans notre quotidien.
 
-Tu découvriras peut-être que les bienfaits sont plus nombreux que tu ne le pensais.`,
+Un proche qui prend de nos nouvelles, un toit pour nous abriter, la santé, un repas partagé ou simplement un sourire...
+
+Autant de cadeaux qui nous rappellent combien nous avons de raisons de dire Al-Hamdoulillah (الْحَمْدُ لِلَّهِ).`,
     dhikr: "hamd",
-    source: "Coran, sourate 14 (Ibrahim), verset 34 : « وَءَاتَىٰكُم مِّن كُلِّ مَا سَأَلْتُمُوهُ ۚ وَإِن تَعُدُّوا۟ نِعْمَتَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱلْإِنسَـٰنَ لَظَلُومٌ كَفَّارٌ ٣٤\nEt Il vous a accordé de tout ce que vous Lui avez demandé. Et si vous comptiez les bienfaits d’Allah, vous ne sauriez les dénombrer. L’homme est vraiment très injuste, très ingrat. »"
+    source: "Coran, Sourate 14 (Ibrahim), verset 34 : « وَءَاتَىٰكُم مِّن كُلِّ مَا سَأَلْتُمُوهُ ۚ وَإِن تَعُدُّوا۟ نِعْمَتَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱلْإِنسَـٰنَ لَظَلُومٌ كَفَّارٌ ٣٤\nEt Il vous a accordé de tout ce que vous Lui avez demandé. Et si vous comptiez les bienfaits d’Allah, vous ne sauriez les dénombrer. L’homme est vraiment très injuste, très ingrat. »"
   },
 
   9: {
     type: "pratique",
-    titre: "Mettre de la vie dans ta maison",
-    texte: `Si tu le peux, mets de la vie dans ta maison aujourd'hui en y récitant Sourate Al-Baqara. Et Allah sait mieux.`,
-    source: "Sahih Muslim (780) - Narrateur : Abu Hurayra : « Ne faites pas de vos maisons des tombes : récitez-y la sourate Al-Baqarah. »"
+    titre: "Une maison où résonne le Coran",
+    texte: `La récitation du Coran apporte une belle place à la spiritualité dans notre quotidien. Et si tu en as l'occasion, pourquoi ne pas prendre un moment pour réciter Sourate Al-Baqara chez toi ?`,
+    lien: { url: "https://www.youtube.com/watch?v=OVXoHN76KKI", texte: "Découvrir Sourate Al-Baqarah" },
+    source: "Sahih Muslim (780) - Narrateur : Abu Hurayra : « Ne faites pas de vos maisons des tombes : récitez-y la Sourate Al-Baqarah. »"
   },
 
   10: {
     type: "action",
-    titre: "Faire une aumône discrète",
-    texte: `Fais une aumône (*Sadaqa*), même modeste, en toute discrétion.`,
+    titre: "Faire une aumône (sadaqa) en toute discrétion",
+    texte: `Une petite sadaqa, même modeste, peut être une belle occasion de faire le bien. Tu peux par exemple offrir un repas, aider une personne dans le besoin ou faire un don selon tes moyens.
+
+Et si tu le souhaites garde ce geste entre toi et Allah sans chercher à être vu ou remercié.`,
     source: "Sahih al-Bukhari (6018) - Narrateur : Abu Hurayra : « Sept personnes seront couvert par Allah dans son ombre le jour où il n’y aura pas d’autre ombre que son ombre [...] un homme qui a fait une aumône qu’il a cachée au point où sa main gauche ne sait pas ce que sa main droite a dépensée. »"
   },
 
@@ -600,34 +606,38 @@ Tu découvriras peut-être que les bienfaits sont plus nombreux que tu ne le pen
   11: {
     type: "pratique",
     titre: "Le dhikr après chaque prière",
-    texte: `Essaie de préserver tes cinq prières quotidiennes et, si tu le peux, prends quelques minutes après chacune pour faire du *Dhikr* (l'évocation d'Allah).`,
+    texte: `Essaie de préserver tes cinq prières quotidiennes en essayant de prendre quelques minutes après chacune pour faire du *Dhikr* (l'évocation d'Allah).`,
     dhikr: "libre",
-    source: "Coran, sourate 33 (Al-Ahzab), verset 41 : « يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا ٤١\nÔ vous qui croyez ! Evoquez Allah d’une façon abondante. »"
+    source: "Coran, Sourate 33 (Al-Ahzab), verset 41 : « يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا ٤١\nÔ vous qui croyez ! Evoquez Allah d’une façon abondante. »"
   },
 
 
   12: {
     type: "reflexion",
-    titre: "Protéger sa concentration pendant la prière (Khushu')",
+    titre: "Protéger sa concentration pendant la prière",
     texte: `Entre les écrans et les sollicitations du quotidien, notre esprit reste souvent dispersé au moment de prier. Préparer son cœur quelques minutes avant l'appel transforme la prière en un véritable refuge.
 
 - **Créer un sas de calme :** coupe tes notifications ou mets ton téléphone en mode avion 10 minutes avant la prière.
 - **Poser son intention :** prends quelques secondes de silence debout avant le *Takbir* d'ouverture pour te rappeler devant Qui tu te tiens.
 
-**Action du jour :** Applique ce rituel de déconnexion avant au moins deux prières aujourd'hui, et observe la différence dans ta sérénité.`
+**Action du jour :** Applique ce rituel de déconnexion avant au moins deux prières aujourd'hui et observe la différence dans ta sérénité.`
   },
 
   13: {
     type: "saviez",
-    titre: "Une nouvelle invocation",
-    texte: `Apprends par cœur une nouvelle invocation (*Dou'a*) prophétique du matin ou du soir.`,
+    titre: "Apprendre une nouvelle invocation",
+    texte: `Choisis une dou'a du matin ou du soir que tu ne connais pas encore. Apprends-la petit à petit, comprends sa signification et essaie de la retenir.
+
+Chaque nouvelle invocation apprise est un rappel que tu pourras retrouver au fil de tes journées !`,
   },
 
   14: {
     type: "pratique",
     titre: "Zéro gaspillage à table",
-    texte: `Évite tout gaspillage alimentaire à l'Iftar et au Sahour : cuisine juste ce qu'il faut et réutilise les restes.`,
-    source: "Coran, sourate 7 (Al-A'raf), verset 31 : « ۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ ٣١\nÔ enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès. »"
+    texte: `Lors du mois du Ramadan, les repas sont parfois préparés en grande quantité. C'est aussi l'occasion de faire attention à ne pas gaspiller : préparer des quantités adaptées, conserver ce qui reste et penser à réutiliser les aliments pour un prochain repas.
+
+Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nous accorde.`,
+    source: "Coran, Sourate 7 (Al-A'raf), verset 31 : « ۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ ٣١\nÔ enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès. »"
   },
 
   15: {
@@ -635,24 +645,24 @@ Tu découvriras peut-être que les bienfaits sont plus nombreux que tu ne le pen
     titre: "Autour du Coran",
     questions: [
       {
-        question: "Combien de sourates du Coran sont majoritairement qualifiées de médinoises ?",
+        question: "Combien de sourates du Coran sont traditionnellement qualifiées de médinoises ?",
         choix: ["86 sourates", "28 sourates", "114 sourates"],
         reponse: 1,
         explication: "On compte généralement 28 sourates médinoises et 86 sourates mecquoises. Les savants précisent que ce classement repose surtout sur le contexte de révélation avant ou après l'Hégire plutôt que sur le seul lieu géographique.",
         source: "Sciences du Coran ('Ulum al-Qur'an) et tradition exégétique classique"
       },
       {
-        question: "Sur quelle durée globale la révélation du Coran par l'ange Jibril (Gabriel) s'est-elle étendue ?",
+        question: "Sur quelle durée globale la révélation du Coran au Prophète Muhammad (ﷺ) s'est-elle étendue ?",
         choix: ["Environ 10 ans", "Environ 40 ans", "Environ 23 ans"],
         reponse: 2,
-        explication: "La révélation a débuté vers l'âge de 40 ans du Prophète Muhammad (paix et salut sur lui) et s'est poursuivie sur environ 23 ans : environ 13 ans à La Mecque puis 10 ans à Médine.",
+        explication: "La révélation a débuté vers l'âge de 40 ans du Prophète Muhammad (ﷺ) et s'est poursuivie sur environ 23 ans : environ 13 ans à La Mecque puis 10 ans à Médine.",
         source: "Coran (notamment 2:185 et 17:106) et Sira nabawiyya"
       },
       {
         question: "Quel prophète est mentionné nommément le plus grand nombre de fois dans le Coran ?",
-        choix: ["Moussa (Moïse)", "Ibrahim (Abraham)", "Muhammad (paix et salut sur lui)"],
+        choix: ["Moussa (Moïse)", "Ibrahim (Abraham)", "Muhammad (ﷺ)"],
         reponse: 0,
-        explication: "Le prophète Moussa (Moïse, paix sur lui) est cité 136 fois par son nom dans le Coran.",
+        explication: "Le prophète Moussa (paix sur lui) est cité 136 fois par son nom dans le Coran.",
         source: "Coran (indexation des occurrences prophétiques, notamment sourates 2, 7, 20 et 28)"
       }
     ]
@@ -661,32 +671,39 @@ Tu découvriras peut-être que les bienfaits sont plus nombreux que tu ne le pen
   16: {
     type: "action",
     titre: "Rendre service",
-    texte: `Rends service à une personne aujourd'hui, selon tes possibilités : aider à porter des courses, donner un coup de main à la maison ou au travail, écouter quelqu'un ou faciliter une tâche du quotidien. Les petits gestes comptent aussi.`,
+    texte: `Un petit coup de main peut parfois faciliter la journée de quelqu'un. Aider à porter des courses, donner un coup de main à la maison, accompagner une personne dans une tâche ou simplement prendre le temps d'écouter…
+
+Les occasions de rendre service sont nombreuses.`,
     source: "Sahih al-Bukhari (5353) - Narrateur : Abu Hurayra : « Celui qui s'occupe de la veuve et du pauvre est comme le combattant dans le sentier d'Allah ou celui qui prie toute la nuit et jeûne toute la journée. »"
   },
 
   17: {
     type: "saviez",
-    titre: "La bataille de Badr",
-    texte: `Comprends le contexte historique de la bataille de Badr, qui a eu lieu un 17 Ramadan, et ses enseignements sur la patience et la confiance en Dieu.`,
-    source: "Coran, sourate 3 (Al Imran), verset 123"
+    titre: "Découvrir la bataille de Badr",
+    texte: `Prends quelques minutes pour découvrir l'histoire de la bataille de Badr, l'un des événements marquants des débuts de l'islam.
+
+Découvre dans quelles circonstances elle a eu lieu, comment les musulmans ont vécu cette épreuve et quels enseignements on peut en tirer sur la patience, la persévérance et la confiance en Allah.`,
+    source: "Coran, Sourate 3 (Al Imran), verset 123 : « وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ ١٢٣ \n Certes, Allah vous a donné la victoire, à Badr, alors que vous étiez humiliés. Craignez donc Allah ! Afin que vous soyez reconnaissants !\n »  "
   },
 
   18: {
     type: "pratique",
-    titre: "Une soirée sans écran",
+    titre: "Passer une soirée sans écran",
     texte: `Passe une soirée sans écran après la prière du soir. Profites-en pour lire le Coran, méditer, faire du Dhikr ou simplement prendre un moment de calme.
 
 Si tu en as l'occasion, partage aussi ce moment avec une personne de ton entourage.`,
   },
 
   19: {
-    type: "action",
-    titre: "Pardonner",
-    texte: `Prends un moment pour réfléchir au pardon. Si quelqu'un t'a blessé, demande à Allah de t'apaiser et, si tu t'en sens capable, essaie progressivement de libérer ton cœur du ressentiment.
+    type: "saviez",
+    titre: "Les hommes de la caverne",
+    texte: `Dans la sourate Al-Kahf (« la Caverne »), Allah raconte l'histoire des hommes de la caverne (*Ahl al-Kahf*) : de jeunes croyants dont le peuple s'était détourné d'Allah. Eux ont gardé leur foi et se sont réfugiés dans une caverne, en demandant à Allah Sa miséricorde et de les guider.
 
-Pardonner ne signifie pas oublier, cautionner une injustice ou renoncer à te protéger.`,
-    source: "Coran, sourate 24 (An-Nur), verset 22"
+Allah les a alors endormis pendant de nombreuses années : 309 ans, selon le Coran. À leur réveil, ils pensaient n'avoir dormi qu'un jour, ou une partie de jour. Allah les a ensuite fait connaître aux gens, pour montrer que Sa promesse est vraie.
+
+Aujourd'hui, prends quelques minutes pour lire ou écouter ce récit, puis demande-toi : qu'est-ce que je confie à Allah en ce moment ?`,
+    source: "Coran, Sourate 18 (Al-Kahf), versets 9 à 26",
+    verif: true
   },
 
   20: {
@@ -705,7 +722,7 @@ Pardonner ne signifie pas oublier, cautionner une injustice ou renoncer à te pr
     titre: "Laylat al-Qadr, la Nuit du Destin",
     texte: `Étudie les mérites de Laylat al-Qadr (la Nuit du Destin), et mémorise l'invocation recommandée pour cette nuit.
 
-Cette nuit rappelle la place particulière du Ramadan dans la révélation du Coran au Prophète Muhammad (paix et salut sur lui). Elle est à rechercher durant les dix dernières nuits du Ramadan, avec une attention particulière aux nuits impaires.
+Cette nuit rappelle la place particulière du Ramadan dans la révélation du Coran au Prophète Muhammad (ﷺ). Elle est à rechercher durant les dix dernières nuits du Ramadan, avec une attention particulière aux nuits impaires.
 
 اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
 
@@ -748,7 +765,7 @@ Demande pardon à Allah, accueille tes efforts avec bienveillance et rappelle-to
     type: "saviez",
     titre: "Les trois sourates protectrices",
     texte: `Lis et médite les trois dernières sourates du Coran : Al-Ikhlas, Al-Falaq et An-Nas.`,
-    source: "Coran, sourates 112 (Al-Ikhlas), 113 (Al-Falaq) et 114 (An-Nas)"
+    source: "Coran, Sourates 112 (Al-Ikhlas), Sourate 113 (Al-Falaq) et 114 (An-Nas)"
   },
 
   27: {
@@ -803,7 +820,7 @@ function auj() {
 function jourReel() { return Math.round((auj() - Date.UTC(DEBUT[0], DEBUT[1] - 1, DEBUT[2])) / 86400000) + 1; }
 
 /* ---------- État (en mémoire seulement, rien n'est enregistré) ---------- */
-var etat = { tab: "aujourdhui", apercu: false, jourApercu: 3, sel: null, reponses: {} };
+var etat = { tab: "aujourdhui", apercu: true, jourApercu: 30, sel: null, reponses: {} };
 function jour() { return etat.apercu ? etat.jourApercu : jourReel(); }
 function jourMax() { return Math.min(jour(), NB); }
 
@@ -904,16 +921,22 @@ function carte(n) {
     var rs = etat.reponses[n] || {}, qs = c.questions || [c], fait = 0, bons = 0;
     qs.forEach(function (q, k) {
       var rep = rs[k], bon = q.bonne !== undefined ? q.bonne : q.reponse;
-      h += '<div class="qbloc">' + (qs.length > 1 ? '<p class="qnum">Question ' + (k + 1) + ' / ' + qs.length + '</p>' : '') + '<p class="qtexte">' + esc(q.question) + '</p><div class="choices">';
-      q.choix.forEach(function (t, i) {
-        var cls = "choice", dis = "";
-        if (rep !== undefined) { dis = " disabled"; if (i === bon) cls += " ok"; else if (i === rep) cls += " ko"; }
-        h += '<button class="' + cls + '" data-q="' + k + '" data-rep="' + i + '"' + dis + '><span>' + esc(t) + '</span></button>';
-      });
-      h += '</div>';
+      h += '<div class="qbloc">' + (qs.length > 1 ? '<p class="qnum">Question ' + (k + 1) + ' / ' + qs.length + '</p>' : '') + '<p class="qtexte">' + esc(q.question) + '</p>';
+      if (q.liste) {
+        h += '<select class="liste' + (rep === undefined ? "" : rep === bon ? " ok" : " ko") + '" data-q="' + k + '" aria-label="Choisis un prophète"' + (rep === undefined ? "" : " disabled") + '><option value="">Choisis un prophète…</option>' +
+          q.liste.map(function (t) { return '<option value="' + esc(t) + '"' + (rep === t ? " selected" : "") + '>' + esc(t) + '</option>'; }).join("") + '</select>';
+      } else {
+        h += '<div class="choices">';
+        q.choix.forEach(function (t, i) {
+          var cls = "choice", dis = "";
+          if (rep !== undefined) { dis = " disabled"; if (i === bon) cls += " ok"; else if (i === rep) cls += " ko"; }
+          h += '<button class="' + cls + '" data-q="' + k + '" data-rep="' + i + '"' + dis + '><span>' + esc(t) + '</span></button>';
+        });
+        h += '</div>';
+      }
       if (rep !== undefined) {
         fait++; if (rep === bon) bons++;
-        h += '<p class="verdict">' + (rep === bon ? "Bravo, c'est ça ! " : "Pas tout à fait. ") + esc(q.explication) + '</p>';
+        h += '<p class="verdict">' + (rep === bon ? "Bravo, c'est ça ! " : "Pas tout à fait. ") + (q.liste && rep !== bon ? "C'était : " + esc(bon) + ". " : "") + esc(q.explication) + '</p>';
         if (qs.length > 1 && q.source) h += srcHtml("Source", q.source);
       }
       h += '</div>';
@@ -932,8 +955,8 @@ function carte(n) {
 
 function carteRamadan() {
   return '<h2 class="screen-title">Le mois du Ramadan, c\'est quoi ?</h2><section class="card saviez en-bref">' +
-      '<h3>D\'où ça vient ?</h3><p>Pour nous, musulmans, ce mois est béni parce que c\'est durant le ramadan (en 610) que le Prophète Muhammad (paix et salut sur lui) a reçu les premières révélations du Coran par l\'intermédiaire de l\'ange Jibril lors d\'une nuit sacrée que nous appelons <em>Laylat al-Qadr</em> (la « Nuit du Destin »).</p><p>Quelques années plus tard, en 624, Allah nous a prescrit le jeûne de ce mois qui est devenu l\'un des <strong>cinq piliers de notre foi</strong> (aux côtés de l\'attestation de foi, des cinq prières quotidiennes, de l\'aumône légale et du pèlerinage à La Mecque).</p>' +
-      '' + srcHtml("Sources", "Coran, sourate Al-Baqara (2), versets 183 et 185 ; Sahih al-Bukhari 8, Sahih Muslim 16 (les cinq piliers).") + '</section><section class="card saviez en-bref"><h3>À quoi ça sert pour nous ?</h3><p>Le jeûne ne se résume pas à nous priver de nourriture, d\'eau, de tabac et de relations intimes de l\'aube au coucher du soleil. C\'est avant tout un cheminement spirituel :</p><ul><li><strong>Se rapprocher de Allah :</strong> C\'est un mois privilégié pour multiplier nos prières (notamment la nuit), méditer le Coran et demander pardon.</li><li><strong>Maîtriser son ego et se purifier :</strong> En résistant à nos besoins primaires par amour pour Dieu, nous apprenons la patience, l\'autodiscipline et nous purifions notre cœur des mauvaises habitudes.</li><li><strong>Cultiver l\'empathie et la générosité :</strong> Ressentir la faim et la soif nous rappelle concrètement ce que vivent les plus démunis au quotidien. Cela nous pousse à être encore plus généreux, à verser nos aumônes (la <em>Zakat</em> et la <em>Sadaqa</em>) et à offrir des repas.</li><li><strong>Renforcer nos liens fraternels :</strong> Les soirées sont des moments de partage intenses où nous nous retrouvons en famille, entre amis ou à la mosquée pour rompre le jeûne ensemble (l\'<em>Iftar</em>), ce qui soude notre communauté.</li></ul>' +
+      '<h3>D\'où ça vient ?</h3><p>Pour nous, musulmans, ce mois est béni parce que c\'est durant le ramadan (en 610) que le Prophète Muhammad (ﷺ) a reçu les premières révélations du Coran par l\'intermédiaire de l\'ange Jibril lors d\'une nuit sacrée que nous appelons <em>Laylat al-Qadr</em> (la « Nuit du Destin »).</p><p>Quelques années plus tard, en 624, Allah nous a prescrit le jeûne de ce mois qui est devenu l\'un des <strong>cinq piliers de notre foi</strong> (aux côtés de l\'attestation de foi, des cinq prières quotidiennes, de l\'aumône légale et du pèlerinage à La Mecque).</p>' +
+      '' + srcHtml("Sources", "Coran, Sourate Al-Baqara (2), versets 183 et 185 ; Sahih al-Bukhari 8, Sahih Muslim 16 (les cinq piliers).") + '</section><section class="card saviez en-bref"><h3>À quoi ça sert pour nous ?</h3><p>Le jeûne ne se résume pas à nous priver de nourriture, d\'eau, de tabac et de relations intimes de l\'aube au coucher du soleil. C\'est avant tout un cheminement spirituel :</p><ul><li><strong>Se rapprocher de Allah :</strong> C\'est un mois privilégié pour multiplier nos prières (notamment la nuit), méditer le Coran et demander pardon.</li><li><strong>Maîtriser son ego et se purifier :</strong> En résistant à nos besoins primaires par amour pour Dieu, nous apprenons la patience, l\'autodiscipline et nous purifions notre cœur des mauvaises habitudes.</li><li><strong>Cultiver l\'empathie et la générosité :</strong> Ressentir la faim et la soif nous rappelle concrètement ce que vivent les plus démunis au quotidien. Cela nous pousse à être encore plus généreux, à verser nos aumônes (la <em>Zakat</em> et la <em>Sadaqa</em>) et à offrir des repas.</li><li><strong>Renforcer nos liens fraternels :</strong> Les soirées sont des moments de partage intenses où nous nous retrouvons en famille, entre amis ou à la mosquée pour rompre le jeûne ensemble (l\'<em>Iftar</em>), ce qui soude notre communauté.</li></ul>' +
       '</section><section class="card saviez en-bref"><h3>Pourquoi les dates changent-elles chaque année ?</h3><p>Les dates reculent d\'environ <strong>10 à 11 jours</strong> chaque année par rapport au calendrier civil (qui est solaire) :</p><ul><li>Le <strong>calendrier hégirien</strong> est strictement lunaire et rythmé par l\'observation des cycles de la Lune.</li><li>Une année lunaire compte 12 mois de 29 ou 30 jours, soit <strong>354 ou 355 jours</strong> au total.</li><li>Comme l\'année solaire dure 365 ou 366 jours, ce calendrier est plus court d\'une dizaine de jours. Pour nous, c\'est aussi une sagesse : cela permet au ramadan de traverser toutes les saisons sur un cycle d\'environ 33 ans, afin que chaque croyant sur Terre vive l\'épreuve et la beauté du jeûne aussi bien pendant les longues journées chaudes d\'été que les courtes journées d\'hiver.</li></ul>' +
       '</section>';
 }
@@ -1107,7 +1130,7 @@ var RESSOURCES = [
   {
     type: "Vidéo",
     titre: "Apprendre Al-Fatiha",
-    description: "Pour apprendre à réciter et à comprendre la sourate Al-Fatiha.",
+    description: "Pour apprendre à réciter et à comprendre la Sourate Al-Fatiha.",
     image: "img/logo-apprendre-islam-youtube.png",
     lien: "https://www.youtube.com/watch?v=23omWACNS3M&t=472s"
   }
@@ -1168,7 +1191,7 @@ var DHIKR = [
   { id: "tahlil", nom: "La ilaha illa Allah", ar: 'لَا إِلَهَ إِلَّا اللهُ', latin: 'Lā ilāha illā Allāh', fr: "Il n'y a de Dieu qu'Allah", obj: 100,
     sig: 'Lā ilāha illā Allāh signifie "Il n\'y a de Dieu digne d\'adoration qu\'Allah". C\'est le cœur de la foi islamique, la déclaration d\'unicité d\'Allah.' },
   { id: "istighfar", nom: "Astaghfirullah", ar: 'أَسْتَغْفِرُ اللهَ', latin: 'Astaghfiru llāh', fr: 'Je demande pardon à Allah', obj: 100,
-    sig: 'Astaghfirullāh signifie "Je demande pardon à Allah". C\'est une invocation de repentir et de purification. Le Prophète ﷺ lui-même la répétait plus de 70 fois par jour.' }
+    sig: 'Astaghfirullāh signifie "Je demande pardon à Allah". C\'est une invocation de repentir et de purification. Le Prophète Muhammad (ﷺ) lui-même la répétait plus de 70 fois par jour.' }
 ];
 var INF_SVG = '<svg class="inf" viewBox="0 0 24 12" aria-label="Sans limite" role="img"><path d="M12 6c-2-3.2-3.6-4.2-5.4-4.2C4 1.8 2 3.6 2 6s2 4.2 4.6 4.2C8.4 10.2 10 9.2 12 6s3.6-4.2 5.4-4.2C20 1.8 22 3.6 22 6s-2 4.2-4.6 4.2C15.6 10.2 14 9.2 12 6z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var CIBLES = [33, 99, 100, 0];
@@ -1262,6 +1285,7 @@ app.addEventListener("click", function (e) {
     var ca = app.querySelector(".card"); if (ca) { ca.classList.add(sens > 0 ? "glisse-d" : "glisse-g"); } }
 });
 app.addEventListener("input", function (e) {
+  if (e.target.classList.contains("liste") && e.target.value) { var n = etat.sel && etat.sel <= jourMax() ? etat.sel : jourMax(); etat.reponses[n] = etat.reponses[n] || {}; etat.reponses[n][+e.target.dataset.q || 0] = e.target.value; rendre(); return; }
   if (e.target.id === "apercu") { etat.apercu = e.target.checked; etat.sel = null; rendre(); }
   if (e.target.id === "jourApercu") {
     etat.jourApercu = +e.target.value; etat.sel = null;
