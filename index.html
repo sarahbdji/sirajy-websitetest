@@ -431,9 +431,9 @@ ul.types { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 
 <script>
 /* ---------- Réglages ---------- */
-var DEBUT = [2026, 12, 24];          // jour 1 (estimé, à confirmer)
+var DEBUT = [2027, 2, 8];          // jour 1 (estimé, à confirmer)
 var NB = 30;
-var PROTO = false;                  // aperçu activé tant que Ramadan n'a pas commencé
+var PROTO = true;                  // aperçu activé tant que Ramadan n'a pas commencé
 
 /* ---------- Contenus (exemples à faire relire, tout contenu religieux doit être sourcé) ---------- */
 var TYPES = {
@@ -463,7 +463,7 @@ Pour guider cette réflexion, voici trois questions simples à se poser :
     titre: "Apprendre cinq noms d'Allah",
     texte: `Les beaux noms d'Allah (*Asma al-Husna*) nous permettent de mieux Le connaître à travers Ses attributs et Ses qualités. Découvrir cinq noms liés à la miséricorde, à l'amour, au pardon et à la générosité est une belle manière de commencer le Ramadan en nourrissant notre foi.
 
-- **Ar-Rahman (الرحمن)** (Le Tout-Miséricordieux) : désigne une miséricorde vaste, infinie et globale, qui englobe toute la création sans distinction.
+- **Ar-Rahman (الرحمن)** (Le Tout-Miséricordieux) : désigne une miséricorde vaste, infinie et globale qui englobe toute la création sans distinction.
 - **Ar-Rahim (الرحيم)** (Le Très-Miséricordieux) : une miséricorde particulière et durable envers ceux qui font effort de se rapprocher de Dieu.
 - **Al-Karim (الكريم)** (Le Généreux, Le Noble) : Celui qui accorde Ses bienfaits avec noblesse et sans compter.
 - **Al-Wadud (الْوَدُودُ)** (Le Très-Aimant) : un amour profond et constant envers les serviteurs sincères.
@@ -480,7 +480,7 @@ source:"Titre : La signification du nom d'Allah Ar-Rahman ; Auteur : l'équipe A
     titre: "Partager un repas",
     texte: `Si tu en as la possibilité, offre un repas ou une portion de ton Iftar à une personne qui jeûne. Cela peut être un proche, un voisin ou une personne dans le besoin.
 
-Et si tu ne peux pas le faire matériellement, rappelle-toi que la générosité prend aussi d'autres formes : une attention, une parole bienveillante ou un service rendu.`,
+Et si tu ne peux pas le faire matériellement, rappelle-toi que la générosité prend aussi d'autres formes : une attention, une parole bienveillante ou même un service rendu.`,
     source: "Jami' at-Tirmidhi (807) - Narrateur : Zayd ibn Khalid Al Jouhni, Grade : Sahih (Al-Albani) : « Celui qui nourrit un jeûneur pour la rupture du jeûne aura la même récompense que lui sans que cela n’enlève rien à la récompense du jeûneur. »"
   },
 
@@ -509,7 +509,7 @@ Tout au long de cette journée, essayons de préserver nos paroles, d'éviter le
         liste: PROPHETES,
         reponse: "Ibrahim",
         explication: "Ibrahim a demandé à voir comment Allah redonne la vie aux morts. Allah lui a montré un signe avec quatre oiseaux.",
-        source: "Coran, Sourate 2 (Al-Baqara), Verset 260 : « وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ٢٦٠ \nEt quand Abraham dit : 'Seigneur ! Montre-moi comment Tu ressuscites les morts', Allah dit : 'Ne crois-tu pas encore ?' 'Si !'' dit Abraham; 'mais que mon cœur soit rassuré'. 'Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu’Allah est Puissant et Sage. »"
+        source: "Coran, Sourate 2 (Al-Baqara), Verset 260 : « وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ ۖ قَالَ أَوَلَمْ تُؤْمِن ۖ قَالَ بَلَىٰ وَلَـٰكِن لِّيَطْمَئِنَّ قَلْبِى ۖ قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا ۚ وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ ٢٦٠ \nEt quand Abraham dit : 'Seigneur ! Montre-moi comment Tu ressuscites les morts', Allah dit : 'Ne crois-tu pas encore ?' 'Si !'' dit Abraham; 'mais que mon cœur soit rassuré'. 'Prends donc, dit Allah, quatre oiseaux, apprivoise-les (et coupe-les) puis, sur des monts séparés, mets-en un fragment ensuite appelle-les: ils viendront à toi en toute hâte. Et sache qu’Allah est Puissant et Sage. »"
       },
       {
         question: "J'ai demandé à Allah de me permettre de comprendre le langage d'une créature particulièrement petite. Cette demande m'a permis de découvrir une scène étonnante avec mon armée. Qui suis-je ?",
@@ -634,7 +634,7 @@ Chaque nouvelle invocation apprise est un rappel que tu pourras retrouver au fil
   14: {
     type: "pratique",
     titre: "Zéro gaspillage à table",
-    texte: `Lors du mois du Ramadan, les repas sont parfois préparés en grande quantité. C'est aussi l'occasion de faire attention à ne pas gaspiller : préparer des quantités adaptées, conserver ce qui reste et penser à réutiliser les aliments pour un prochain repas.
+    texte: `Lors du mois de Ramadan, les repas sont parfois préparés en grande quantité. C'est aussi l'occasion de faire attention à ne pas gaspiller : préparer des quantités adaptées, conserver ce qui reste et penser à réutiliser les aliments pour un prochain repas.
 
 Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nous accorde.`,
     source: "Coran, Sourate 7 (Al-A'raf), verset 31 : « ۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ ٣١\nÔ enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès. »"
@@ -662,7 +662,7 @@ Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nou
         question: "Quel prophète est mentionné nommément le plus grand nombre de fois dans le Coran ?",
         choix: ["Moussa (Moïse)", "Ibrahim (Abraham)", "Muhammad (ﷺ)"],
         reponse: 0,
-        explication: "Le prophète Moussa (Moïse, paix sur lui) est cité 136 fois par son nom dans le Coran.",
+        explication: "Le prophète Moussa (paix sur lui) est cité 136 fois par son nom dans le Coran.",
         source: "Coran (indexation des occurrences prophétiques, notamment sourates 2, 7, 20 et 28)"
       }
     ]
@@ -722,7 +722,7 @@ Aujourd'hui, prends quelques minutes pour lire ou écouter ce récit, puis deman
     titre: "Laylat al-Qadr, la Nuit du Destin",
     texte: `Étudie les mérites de Laylat al-Qadr (la Nuit du Destin), et mémorise l'invocation recommandée pour cette nuit.
 
-Cette nuit rappelle la place particulière du Ramadan dans la révélation du Coran au Prophète Muhammad (ﷺ). Elle est à rechercher durant les dix dernières nuits du Ramadan, avec une attention particulière aux nuits impaires.
+Cette nuit rappelle la place particulière du mois de Ramadan dans la révélation du Coran au Prophète Muhammad (ﷺ). Elle est à rechercher durant les dix dernières nuits du mois de Ramadan, avec une attention particulière aux nuits impaires.
 
 اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
 
@@ -741,7 +741,7 @@ Cette nuit rappelle la place particulière du Ramadan dans la révélation du Co
   23: {
     type: "pratique",
     titre: "Chercher la Nuit du Destin",
-    texte: `Consacre un moment à l'adoration pendant les dix dernières nuits du Ramadan. Prie, lis le Coran, fais du Dhikr et multiplie les invocations.
+    texte: `Consacre un moment à l'adoration pendant les dix dernières nuits du mois de Ramadan. Prie, lis le Coran, fais du Dhikr et multiplie les invocations.
 
 N'attends pas nécessairement une nuit particulière : chaque nuit est une occasion de te rapprocher d'Allah.`,
     source: "Sahih al-Bukhari (2017) et Sahih Muslim (1169) - Narrateur : Aicha : « Cherchez la nuit du destin dans les nuits impaires des dix derniers jours de Ramadan. »"
@@ -779,14 +779,14 @@ Prends le temps de découvrir les droits du voisin en islam et réfléchis à un
   28: {
     type: "action",
     titre: "Un cadeau pour un enfant",
-    texte: `Si tu en as l'occasion, offre un livre, un petit cadeau ou une attention à un enfant pour lui transmettre la joie et les belles valeurs du Ramadan.
+    texte: `Si tu en as l'occasion, offre un livre, un petit cadeau ou une attention à un enfant pour lui transmettre la joie et les belles valeurs du mois de Ramadan.
 
 Tu peux aussi simplement partager avec lui une histoire ou une activité autour de ce mois béni.`,
   },
 
   29: {
     type: "reflexion",
-    titre: "Accueillir la fin du Ramadan",
+    titre: "Accueillir la fin du mois de Ramadan",
     texte: `Le Ramadan touche bientôt à sa fin. Prends un moment pour faire le bilan de ce mois : qu'as-tu appris ? Quelles habitudes aimerais-tu conserver ? Dans quels domaines souhaites-tu continuer à progresser ?
 
 Ne cherche pas à être parfait : l'essentiel est de poursuivre tes efforts, même modestement, après le Ramadan.`,
@@ -801,17 +801,6 @@ Cela peut passer par une tenue propre, une attention envers un proche, un messag
   }
 };
 
-/* ---------- Mots d'accompagnement ---------- */
-function mot(j) {
-  if (j === 1) return "Bienvenue dans ce mois. On avance doucement, un jour à la fois.";
-  if (j <= 7) return "Tu prends ton rythme. Aujourd'hui, une seule petite chose.";
-  if (j <= 14) return "Tu as pris le pli. Continue à ton rythme.";
-  if (j === 15) return "Déjà la moitié du chemin. Bravo d'être là !";
-  if (j <= 22) return "Tu tiens bon. Pense à te reposer aussi.";
-  if (j <= 29) return "La fin du mois approche. Prends soin de toi.";
-  return "Dernier jour... Mais le chemin continue !";
-}
-
 /* ---------- Dates ---------- */
 function auj() {
   var s = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date()).split("-").map(Number);
@@ -820,7 +809,7 @@ function auj() {
 function jourReel() { return Math.round((auj() - Date.UTC(DEBUT[0], DEBUT[1] - 1, DEBUT[2])) / 86400000) + 1; }
 
 /* ---------- État (en mémoire seulement, rien n'est enregistré) ---------- */
-var etat = { tab: "aujourdhui", apercu: false, jourApercu: 30, sel: null, reponses: {} };
+var etat = { tab: "aujourdhui", apercu: true, jourApercu: 30, sel: null, reponses: {} };
 function jour() { return etat.apercu ? etat.jourApercu : jourReel(); }
 function jourMax() { return Math.min(jour(), NB); }
 
@@ -954,10 +943,10 @@ function carte(n) {
 }
 
 function carteRamadan() {
-  return '<h2 class="screen-title">Le mois du Ramadan, c\'est quoi ?</h2><section class="card saviez en-bref">' +
-      '<h3>D\'où ça vient ?</h3><p>Pour nous, musulmans, ce mois est béni parce que c\'est durant le ramadan (en 610) que le Prophète Muhammad (ﷺ) a reçu les premières révélations du Coran par l\'intermédiaire de l\'ange Jibril lors d\'une nuit sacrée que nous appelons <em>Laylat al-Qadr</em> (la « Nuit du Destin »).</p><p>Quelques années plus tard, en 624, Allah nous a prescrit le jeûne de ce mois qui est devenu l\'un des <strong>cinq piliers de notre foi</strong> (aux côtés de l\'attestation de foi, des cinq prières quotidiennes, de l\'aumône légale et du pèlerinage à La Mecque).</p>' +
+  return '<h2 class="screen-title">Le mois de Ramadan, c\'est quoi ?</h2><section class="card saviez en-bref">' +
+      '<h3>D\'où ça vient ?</h3><p>Pour nous, musulmans, ce mois est béni parce que c\'est durant le mois de Ramadan (en 610) que le Prophète Muhammad (ﷺ) a reçu les premières révélations du Coran par l\'intermédiaire de l\'ange Jibril lors d\'une nuit sacrée que nous appelons <em>Laylat al-Qadr</em> (la « Nuit du Destin »).</p><p>Quelques années plus tard, en 624, Allah nous a prescrit le jeûne de ce mois qui est devenu l\'un des <strong>cinq piliers de notre foi</strong> (aux côtés de l\'attestation de foi, des cinq prières quotidiennes, de l\'aumône légale et du pèlerinage à La Mecque).</p>' +
       '' + srcHtml("Sources", "Coran, Sourate Al-Baqara (2), versets 183 et 185 ; Sahih al-Bukhari 8, Sahih Muslim 16 (les cinq piliers).") + '</section><section class="card saviez en-bref"><h3>À quoi ça sert pour nous ?</h3><p>Le jeûne ne se résume pas à nous priver de nourriture, d\'eau, de tabac et de relations intimes de l\'aube au coucher du soleil. C\'est avant tout un cheminement spirituel :</p><ul><li><strong>Se rapprocher de Allah :</strong> C\'est un mois privilégié pour multiplier nos prières (notamment la nuit), méditer le Coran et demander pardon.</li><li><strong>Maîtriser son ego et se purifier :</strong> En résistant à nos besoins primaires par amour pour Dieu, nous apprenons la patience, l\'autodiscipline et nous purifions notre cœur des mauvaises habitudes.</li><li><strong>Cultiver l\'empathie et la générosité :</strong> Ressentir la faim et la soif nous rappelle concrètement ce que vivent les plus démunis au quotidien. Cela nous pousse à être encore plus généreux, à verser nos aumônes (la <em>Zakat</em> et la <em>Sadaqa</em>) et à offrir des repas.</li><li><strong>Renforcer nos liens fraternels :</strong> Les soirées sont des moments de partage intenses où nous nous retrouvons en famille, entre amis ou à la mosquée pour rompre le jeûne ensemble (l\'<em>Iftar</em>), ce qui soude notre communauté.</li></ul>' +
-      '</section><section class="card saviez en-bref"><h3>Pourquoi les dates changent-elles chaque année ?</h3><p>Les dates reculent d\'environ <strong>10 à 11 jours</strong> chaque année par rapport au calendrier civil (qui est solaire) :</p><ul><li>Le <strong>calendrier hégirien</strong> est strictement lunaire et rythmé par l\'observation des cycles de la Lune.</li><li>Une année lunaire compte 12 mois de 29 ou 30 jours, soit <strong>354 ou 355 jours</strong> au total.</li><li>Comme l\'année solaire dure 365 ou 366 jours, ce calendrier est plus court d\'une dizaine de jours. Pour nous, c\'est aussi une sagesse : cela permet au ramadan de traverser toutes les saisons sur un cycle d\'environ 33 ans, afin que chaque croyant sur Terre vive l\'épreuve et la beauté du jeûne aussi bien pendant les longues journées chaudes d\'été que les courtes journées d\'hiver.</li></ul>' +
+      '</section><section class="card saviez en-bref"><h3>Pourquoi les dates changent-elles chaque année ?</h3><p>Les dates reculent d\'environ <strong>10 à 11 jours</strong> chaque année par rapport au calendrier civil (qui est solaire) :</p><ul><li>Le <strong>calendrier hégirien</strong> est strictement lunaire et rythmé par l\'observation des cycles de la Lune.</li><li>Une année lunaire compte 12 mois de 29 ou 30 jours, soit <strong>354 ou 355 jours</strong> au total.</li><li>Comme l\'année solaire dure 365 ou 366 jours, ce calendrier est plus court d\'une dizaine de jours.</li></ul>' +
       '</section>';
 }
 
@@ -983,7 +972,7 @@ function compteurHtml() {
     '<p class="cpt-n">' + r + '<span>jour' + (r > 1 ? "s" : "") + '</span></p>' +
     (pts ? '<div class="cpt-dots" role="img" aria-label="' + r + ' jours restants">' + pts + '</div>' : '') +
     '<p class="cpt-s">' + (r === 1 ? 'Début prévu demain, inshAllah.' : 'Début prévu vers le ' + dateTxt + ', inshAllah.') + '</p>' +
-    '<p class="cpt-n2">Chaque point est un jour. La lune marque le premier jour de Ramadan.</p></section>';
+    '<p class="cpt-n2">Chaque point est un jour. La lune marque le premier jour du mois de Ramadan.</p></section>';
 }
 
 function ecranAccueil() {
@@ -994,7 +983,7 @@ function ecranAccueil() {
   if (j < 1) {
     return entete() + compteurHtml();
   } else if (j <= NB) {
-    h += '<p class="hero-k">Bienvenue sur Sirajy</p><p class="hero-n">' + mj + '<small> / ' + NB + '</small></p><p class="hero-l">Jour de Ramadan</p><p class="hero-s">' + esc(mot(mj)) + '</p>' +
+    h += '<p class="hero-k">Bienvenue sur Sirajy</p><p class="hero-n">' + mj + '<small> / ' + NB + '</small></p><p class="hero-l">Jour de Ramadan</p>' +
          '<button class="pbtn hero-btn" type="button" data-goto="aujourdhui">' + (c ? esc(c.titre) : "Voir la carte du jour") + ' →</button>';
   } else {
     h += '<p class="hero-k">Bienvenue sur Sirajy</p><p class="hero-l">Ramadan est terminé</p><p class="hero-s">Tu peux relire tous les jours.</p>' +
@@ -1013,7 +1002,7 @@ function ecranAujourdhui() {
   var max = jourMax(), n = etat.sel && etat.sel <= max ? etat.sel : max;
   var h = entete();
   if (j > NB) h += '<div class="banner">Ramadan est terminé. Tu peux relire tous les jours.</div>';
-  h += (n === max ? '<p class="hello">' + mot(n) + '</p>' : '') + carte(n);
+  h += carte(n);
   h += '<div class="pager"><button class="pbtn" data-nav="-1"' + (n <= 1 ? " disabled" : "") + '>← Jour ' + (n - 1) + '</button>' +
        '<button class="pbtn" data-nav="1"' + (n >= max ? " disabled" : "") + '>Jour ' + (n + 1) + ' →</button></div>';
   return h;
@@ -1038,9 +1027,9 @@ function ecranCalendrier() {
 
 function ecranApropos() {
   return entete() + '<h2 class="screen-title">À propos</h2>' +
-    '<div class="box"><h3>Qu\'est-ce que Sirajy ?</h3><p>Sirajy est un petit site qui t\'accompagne pendant le mois de Ramadan, en français. Chaque jour, une nouvelle carte s\'ouvre : elle est courte, simple à lire et appuyée sur des sources quand il y en a.</p>' +
-    '</div><div class="box"><h3>À quoi ça sert ?</h3><p>T\'accompagner chaque jour avec une action concrète en accord avec les valeurs de l\'islam et l\'esprit du ramadan. L\'objectif : ancrer de bonnes habitudes durant ce mois béni pour les faire durer toute l\'année.</p>' +
-    '</div><div class="box"><h3>Ce que tu peux faire</h3><ul><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"/></svg><strong>Aujourd\'hui :</strong> lire la carte du jour. Avant Ramadan, tu y trouves des idées pour te préparer.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10.5h17"/></svg><strong>30 jours :</strong> voir le calendrier et relire les jours déjà passés. Les prochains s\'ouvrent le moment venu.</li><li><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1.8v2.4"/><path d="M8.2 7.4 12 4.4l3.8 3"/><rect x="6.8" y="7.4" width="10.4" height="10" rx="3.2"/><path d="M12 7.4v10M9.4 21.6h5.2M10 17.4v4.2M14 17.4v4.2"/></g></svg><strong>Ramadan :</strong> comprendre en bref ce qu\'est ce mois.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10 5.2 7 4.7 3.8 5.2v12.6c3.2-.5 6.2 0 8.2 1.6 2-1.6 5-2.1 8.2-1.6V5.2c-3.2-.5-6.2 0-8.2 1.6z"/><path d="M12 6.8v12.6"/></svg><strong>Ressources :</strong> des livres et des références pour aller plus loin.</li></ul>' +
+    '<div class="box"><h3>Qu\'est-ce que Sirajy ?</h3><p>Sirajy est un petit site qui t\'accompagne pendant le mois de Ramadan, en français. Chaque jour, une nouvelle carte s\'ouvre : elle est courte, simple à lire et appuyée sur des sources lorsque c\'est pertinent.</p>' +
+    '</div><div class="box"><h3>À quoi ça sert ?</h3><p>À te proposer chaque jour une action concrète, fidèle aux valeurs de l\'islam et à l\'esprit du mois de Ramadan. L\'idée est d\'installer de bonnes habitudes pendant ce mois béni et les garder toute l\'année.</p>' +
+    '</div><div class="box"><h3>Ce que tu peux faire</h3><ul><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"/></svg><strong>Aujourd\'hui :</strong> lire la carte du jour. Avant Ramadan, tu y trouves des idées pour te préparer.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10.5h17"/></svg><strong>30 jours :</strong> parcourir le calendrier et relire les cartes passées ; les suivantes s\'ouvrent au fil du mois.</li><li><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1.8v2.4"/><path d="M8.2 7.4 12 4.4l3.8 3"/><rect x="6.8" y="7.4" width="10.4" height="10" rx="3.2"/><path d="M12 7.4v10M9.4 21.6h5.2M10 17.4v4.2M14 17.4v4.2"/></g></svg><strong>Ramadan :</strong> retrouver l\'essentiel pour comprendre ce mois.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10 5.2 7 4.7 3.8 5.2v12.6c3.2-.5 6.2 0 8.2 1.6 2-1.6 5-2.1 8.2-1.6V5.2c-3.2-.5-6.2 0-8.2 1.6z"/><path d="M12 6.8v12.6"/></svg><strong>Ressources :</strong> quelques références.</li></ul>' +
     '</div><div class="box"><h3>Les cinq sortes de cartes</h3><ul><li class="saviez"><i class="mk dot"></i><strong>Apprentissage :</strong> une chose à apprendre.</li><li class="action"><i class="mk dot"></i><strong>Bonne action du jour :</strong> un petit geste à faire dans la journée.</li><li class="reflexion"><i class="mk dot"></i><strong>Pour réfléchir :</strong> une idée qui invite à prendre un moment pour toi.</li><li class="pratique"><i class="mk dot"></i><strong>Bonne pratique :</strong> une habitude à adopter, comme une prière ou un dhikr.</li><li class="quiz"><i class="mk dot"></i><strong>Mini-quiz :</strong> une question avec des réponses à choisir.</li></ul></div>' +
     '<div class="box"><h3>Les contenus</h3><p>Chaque carte donne sa source quand il y en a une. Les cartes marquées « À relire » attendent encore une vérification de leur référence.</p></div>' +
     (PROTO ? '<div class="box"><h3>Aperçu</h3><label class="switch"><input type="checkbox" id="apercu"' + (etat.apercu ? " checked" : "") + '> Simuler un jour de Ramadan</label>' +
