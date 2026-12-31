@@ -431,9 +431,9 @@ ul.types { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 
 <script>
 /* ---------- Réglages ---------- */
-var DEBUT = [2027, 2, 8];          // jour 1 (estimé, à confirmer)
+var DEBUT = [2026, 2, 8];          // jour 1 (estimé, à confirmer)
 var NB = 30;
-var PROTO = true;                  // aperçu activé tant que Ramadan n'a pas commencé
+var PROTO = false;                  // aperçu activé tant que Ramadan n'a pas commencé
 
 /* ---------- Contenus (exemples à faire relire, tout contenu religieux doit être sourcé) ---------- */
 var TYPES = {
@@ -559,10 +559,10 @@ Tout au long de cette journée, essayons de préserver nos paroles, d'éviter le
 
   7: {
     type: "action",
-    titre: "Prendre des nouvelles d'un proche malade",
-    texte: `Dans notre entourage, certaines personnes traversent des moments que l'on ne voit pas toujours. Une maladie, une solitude, une période difficile…
+    titre: "Prendre des nouvelles d'un proche",
+    texte: `Nous avons tous, à certains moments de notre vie, besoin d'une attention, d'un mot gentil ou simplement de sentir que quelqu'un pense à nous.
 
-Un petit signe d'attention peut alors avoir une grande valeur. Et parfois, même lorsque l'on ne peut pas être présent, une invocation sincère reste une belle manière de témoigner son affection.
+Une maladie, un moment de solitude ou une période difficile peuvent toucher chacun d'entre nous. Alors, même lorsque l'on ne peut pas être présent, une invocation sincère est une belle manière de témoigner son affection et de penser aux autres.
 
 Qu'Allah soulage les personnes éprouvées et accorde à chacun douceur et apaisement.
 
@@ -575,30 +575,35 @@ Si tu souhaites aller plus loin, l'association Ziyara Project accompagne les per
 
   8: {
     type: "reflexion",
-    titre: "Dix bienfaits à remercier",
-    texte: `Il y a des jours où l'on attend de grandes choses pour être heureux alors que de nombreux bienfaits sont déjà présents dans notre quotidien.
+    titre: "Prendre conscience des bienfaits",
+    texte: `On ne prend pas toujours le temps de remarquer les petites choses qui font partie de notre quotidien. Pourtant, elles méritent elles aussi notre attention et notre reconnaissance.
 
-Un proche qui prend de nos nouvelles, un toit pour nous abriter, la santé, un repas partagé ou simplement un sourire...
+Les petites choses du quotidien, les moments de répit, les rencontres, les occasions d'apprendre et toutes ces choses que l'on ne remarque pas toujours…
 
-Autant de cadeaux qui nous rappellent combien nous avons de raisons de dire Al-Hamdoulillah (الْحَمْدُ لِلَّهِ).`,
+Autant de bienfaits, parfois discrets, qui nous invitent à prendre un instant pour les apprécier et à dire Al-Hamdoulillah (الْحَمْدُ لِلَّهِ).`,
     dhikr: "hamd",
-    source: "Coran, Sourate 14 (Ibrahim), verset 34 : « وَءَاتَىٰكُم مِّن كُلِّ مَا سَأَلْتُمُوهُ ۚ وَإِن تَعُدُّوا۟ نِعْمَتَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱلْإِنسَـٰنَ لَظَلُومٌ كَفَّارٌ ٣٤\nEt Il vous a accordé de tout ce que vous Lui avez demandé. Et si vous comptiez les bienfaits d’Allah, vous ne sauriez les dénombrer. L’homme est vraiment très injuste, très ingrat. »"
+    source: "Coran, Sourate 14 (Ibrahim), Verset 34 : « وَءَاتَىٰكُم مِّن كُلِّ مَا سَأَلْتُمُوهُ ۚ وَإِن تَعُدُّوا۟ نِعْمَتَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱلْإِنسَـٰنَ لَظَلُومٌ كَفَّارٌ ٣٤\nEt Il vous a accordé de tout ce que vous Lui avez demandé. Et si vous comptiez les bienfaits d’Allah, vous ne sauriez les dénombrer. L’homme est vraiment très injuste, très ingrat. »"
   },
 
   9: {
     type: "pratique",
-    titre: "Une maison où résonne le Coran",
-    texte: `La récitation du Coran apporte une belle place à la spiritualité dans notre quotidien. Et si tu en as l'occasion, pourquoi ne pas prendre un moment pour réciter Sourate Al-Baqara chez toi ?`,
+    titre: "Découvrir les mérites de Sourate Al-Baqara",
+    texte: `La sourate Al-Baqara occupe une place particulière dans le Coran. Le Prophète ﷺ nous a encouragés à la réciter en mentionnant ses nombreux mérites.
+
+Il a notamment enseigné que Satan fuit l'endroit où elle est récitée.
+
+Si tu en as l'occasion, prends un moment pour la réciter ou pour en écouter la lecture.`,
     lien: { url: "https://www.youtube.com/watch?v=OVXoHN76KKI", texte: "Découvrir Sourate Al-Baqarah" },
-    source: "Sahih Muslim (780) - Narrateur : Abu Hurayra : « Ne faites pas de vos maisons des tombes : récitez-y la Sourate Al-Baqarah. »"
+    source: "Sahih Muslim (780) - Narrateur : Abu Hurayra : « Et ne faites pas de vos maisons des cimetières. Satan s'enfuit de la maison dans laquelle la Sourate Al-Baqarah est récitée. »"
   },
 
   10: {
     type: "action",
     titre: "Faire une aumône (sadaqa) en toute discrétion",
-    texte: `Une petite sadaqa, même modeste, peut être une belle occasion de faire le bien. Tu peux par exemple offrir un repas, aider une personne dans le besoin ou faire un don selon tes moyens.
+    texte: `La sadaqa ne se limite pas aux dons matériels. Elle peut prendre différentes formes : aider quelqu'un, partager un repas, rendre service, offrir un sourire ou avoir une parole bienveillante.
 
-Et si tu le souhaites garde ce geste entre toi et Allah sans chercher à être vu ou remercié.`,
+Chacun peut contribuer à sa manière et selon ses possibilités. Et si tu le souhaites, tu peux garder tes bonnes actions discrètess sans chercher à être vu ou remercié.
+Certaines bonnes actions n'ont besoin d'être connues que d'Allah.`,
     source: "Sahih al-Bukhari (6018) - Narrateur : Abu Hurayra : « Sept personnes seront couvert par Allah dans son ombre le jour où il n’y aura pas d’autre ombre que son ombre [...] un homme qui a fait une aumône qu’il a cachée au point où sa main gauche ne sait pas ce que sa main droite a dépensée. »"
   },
 
@@ -608,36 +613,41 @@ Et si tu le souhaites garde ce geste entre toi et Allah sans chercher à être v
     titre: "Le dhikr après chaque prière",
     texte: `Essaie de préserver tes cinq prières quotidiennes en essayant de prendre quelques minutes après chacune pour faire du *Dhikr* (l'évocation d'Allah).`,
     dhikr: "libre",
-    source: "Coran, Sourate 33 (Al-Ahzab), verset 41 : « يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا ٤١\nÔ vous qui croyez ! Evoquez Allah d’une façon abondante. »"
+    source: "Coran, Sourate 33 (Al-Ahzab), Verset 41 : « يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا ٤١\nÔ vous qui croyez ! Evoquez Allah d’une façon abondante. »"
   },
 
 
   12: {
     type: "reflexion",
-    titre: "Protéger sa concentration pendant la prière",
-    texte: `Entre les écrans et les sollicitations du quotidien, notre esprit reste souvent dispersé au moment de prier. Préparer son cœur quelques minutes avant l'appel transforme la prière en un véritable refuge.
+    titre: "Prendre le temps de se recentrer avant la prière",
+    texte: `Il n'est pas toujours facile de rester concentré pendant la prière. Les pensées, les préoccupations et les sollicitations du quotidien peuvent parfois prendre beaucoup de place.
 
-- **Créer un sas de calme :** coupe tes notifications ou mets ton téléphone en mode avion 10 minutes avant la prière.
-- **Poser son intention :** prends quelques secondes de silence debout avant le *Takbir* d'ouverture pour te rappeler devant Qui tu te tiens.
+Prendre quelques instants avant de commencer peut aider à se rendre plus disponible et à aborder la prière avec davantage de calme.
 
-**Action du jour :** Applique ce rituel de déconnexion avant au moins deux prières aujourd'hui et observe la différence dans ta sérénité.`
+**Quelques idées à essayer :**
+
+- **S'accorder un moment de calme : ** si tu le peux, éloigne ton téléphone ou coupe les notifications quelques minutes avant la prière.
+- **Se rappeler le sens de la prière :** prends quelques secondes pour te recentrer et te rappeler devant Qui tu te tiens avant le Takbir d'ouverture.
+
+
+**Action du jour :** essaie de prendre quelques instants pour te recentrer avant une ou plusieurs prières aujourd'hui. Sans te mettre de pression, observe simplement ce que cela change pour toi.`
   },
 
   13: {
     type: "saviez",
     titre: "Apprendre une nouvelle invocation",
-    texte: `Choisis une dou'a du matin ou du soir que tu ne connais pas encore. Apprends-la petit à petit, comprends sa signification et essaie de la retenir.
+    texte: `Et si tu prenais un moment pour découvrir une invocation que tu ne connais pas encore ? Tu peux choisir une dou'a du matin ou du soir, prendre le temps d'en comprendre le sens et essayer de la mémoriser petit à petit.
 
-Chaque nouvelle invocation apprise est un rappel que tu pourras retrouver au fil de tes journées !`,
+Une invocation apprise peut ainsi devenir un rappel précieux à retrouver au fil de tes journées.`,
   },
 
   14: {
     type: "pratique",
-    titre: "Zéro gaspillage à table",
+    titre: "Éviter le gaspillage alimentaire",
     texte: `Lors du mois de Ramadan, les repas sont parfois préparés en grande quantité. C'est aussi l'occasion de faire attention à ne pas gaspiller : préparer des quantités adaptées, conserver ce qui reste et penser à réutiliser les aliments pour un prochain repas.
 
 Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nous accorde.`,
-    source: "Coran, Sourate 7 (Al-A'raf), verset 31 : « ۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ ٣١\nÔ enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès. »"
+    source: "Coran, Sourate 7 (Al-A'raf), Verset 31 : « ۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ ٣١\nÔ enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès. »"
   },
 
   15: {
@@ -663,23 +673,22 @@ Une petite attention qui permet aussi de prendre soin des bienfaits qu'Allah nou
         choix: ["Moussa (Moïse)", "Ibrahim (Abraham)", "Muhammad (ﷺ)"],
         reponse: 0,
         explication: "Le prophète Moussa (paix sur lui) est cité 136 fois par son nom dans le Coran.",
-        source: "Coran (indexation des occurrences prophétiques, notamment sourates 2, 7, 20 et 28)"
+        source: "Coran (indexation des occurrences prophétiques, notamment Sourates 2, 7, 20 et 28)"
       }
     ]
   },
 
   16: {
-    type: "action",
-    titre: "Rendre service",
-    texte: `Un petit coup de main peut parfois faciliter la journée de quelqu'un. Aider à porter des courses, donner un coup de main à la maison, accompagner une personne dans une tâche ou simplement prendre le temps d'écouter…
+    type: "reflexion",
+    titre: "Faire le point à mi-Ramadan",
+    texte: `La moitié du mois de Ramadan est déjà passée. C'est peut-être l'occasion de prendre un moment pour faire le point et réfléchir à ces premiers jours.
 
-Les occasions de rendre service sont nombreuses.`,
-    source: "Sahih al-Bukhari (5353) - Narrateur : Abu Hurayra : « Celui qui s'occupe de la veuve et du pauvre est comme le combattant dans le sentier d'Allah ou celui qui prie toute la nuit et jeûne toute la journée. »"
+Qu'as-tu appris depuis le début du mois ? As-tu réussi à mettre en place certaines habitudes ? Y a-t-il des choses que tu aimerais améliorer pour la suite ?`,
   },
 
   17: {
     type: "saviez",
-    titre: "Découvrir la bataille de Badr",
+    titre: "(re)Découvrir la bataille de Badr",
     texte: `Prends quelques minutes pour découvrir l'histoire de la bataille de Badr, l'un des événements marquants des débuts de l'islam.
 
 Découvre dans quelles circonstances elle a eu lieu, comment les musulmans ont vécu cette épreuve et quels enseignements on peut en tirer sur la patience, la persévérance et la confiance en Allah.`,
@@ -696,14 +705,17 @@ Si tu en as l'occasion, partage aussi ce moment avec une personne de ton entoura
 
   19: {
     type: "saviez",
-    titre: "Les hommes de la caverne",
-    texte: `Dans la sourate Al-Kahf (« la Caverne »), Allah raconte l'histoire des hommes de la caverne (*Ahl al-Kahf*) : de jeunes croyants dont le peuple s'était détourné d'Allah. Eux ont gardé leur foi et se sont réfugiés dans une caverne, en demandant à Allah Sa miséricorde et de les guider.
+    titre: "(re)Découvrir l'histoire des gens de la caverne",
+    texte: `Dans la Sourate Al-Kahf (« La Caverne »), Allah nous raconte l'histoire de jeunes croyants connus sous le nom des gens de la caverne (Ahl al-Kahf).
 
-Allah les a alors endormis pendant de nombreuses années : 309 ans, selon le Coran. À leur réveil, ils pensaient n'avoir dormi qu'un jour, ou une partie de jour. Allah les a ensuite fait connaître aux gens, pour montrer que Sa promesse est vraie.
+À une époque où leur peuple s'était détourné de la foi, ils ont choisi de rester attachés à leur croyance. Ils se sont réfugiés dans une caverne et ont invoqué Allah en Lui demandant Sa miséricorde et de les guider.
+
+Allah les a alors plongés dans un profond sommeil pendant 309 ans. À leur réveil, ils pensaient n'avoir dormi qu'une journée, ou une partie de celle-ci. Leur histoire est notamment un rappel de la puissance d'Allah et de la véracité de Sa promesse.
 
 Aujourd'hui, prends quelques minutes pour lire ou écouter ce récit, puis demande-toi : qu'est-ce que je confie à Allah en ce moment ?`,
-    source: "Coran, Sourate 18 (Al-Kahf), versets 9 à 26",
-    verif: true
+    lien: { url: "https://www.youtube.com/watch?v=UR-BfdCagU0&t=66s", texte: "(re)Découvrir Sourate Al-Baqarah" },
+    source: "Coran, Sourate 18 (Al-Kahf), Versets 9 à 26",
+  
   },
 
   20: {
@@ -809,7 +821,7 @@ function auj() {
 function jourReel() { return Math.round((auj() - Date.UTC(DEBUT[0], DEBUT[1] - 1, DEBUT[2])) / 86400000) + 1; }
 
 /* ---------- État (en mémoire seulement, rien n'est enregistré) ---------- */
-var etat = { tab: "aujourdhui", apercu: true, jourApercu: 30, sel: null, reponses: {} };
+var etat = { tab: "aujourdhui", apercu: false, jourApercu: 30, sel: null, reponses: {} };
 function jour() { return etat.apercu ? etat.jourApercu : jourReel(); }
 function jourMax() { return Math.min(jour(), NB); }
 
@@ -1027,12 +1039,11 @@ function ecranCalendrier() {
 
 function ecranApropos() {
   return entete() + '<h2 class="screen-title">À propos</h2>' +
-    '<div class="box"><h3>Qu\'est-ce que Sirajy ?</h3><p>Sirajy est un petit site qui t\'accompagne pendant le mois de Ramadan, en français. Chaque jour, une nouvelle carte s\'ouvre : elle est courte, simple à lire et appuyée sur des sources lorsque c\'est pertinent.</p>' +
-    '</div><div class="box"><h3>À quoi ça sert ?</h3><p>À te proposer chaque jour une action concrète, fidèle aux valeurs de l\'islam et à l\'esprit du mois de Ramadan. L\'idée est d\'installer de bonnes habitudes pendant ce mois béni et les garder toute l\'année.</p>' +
-    '</div><div class="box"><h3>Ce que tu peux faire</h3><ul><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"/></svg><strong>Aujourd\'hui :</strong> lire la carte du jour. Avant Ramadan, tu y trouves des idées pour te préparer.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10.5h17"/></svg><strong>30 jours :</strong> parcourir le calendrier et relire les cartes passées ; les suivantes s\'ouvrent au fil du mois.</li><li><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1.8v2.4"/><path d="M8.2 7.4 12 4.4l3.8 3"/><rect x="6.8" y="7.4" width="10.4" height="10" rx="3.2"/><path d="M12 7.4v10M9.4 21.6h5.2M10 17.4v4.2M14 17.4v4.2"/></g></svg><strong>Ramadan :</strong> retrouver l\'essentiel pour comprendre ce mois.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10 5.2 7 4.7 3.8 5.2v12.6c3.2-.5 6.2 0 8.2 1.6 2-1.6 5-2.1 8.2-1.6V5.2c-3.2-.5-6.2 0-8.2 1.6z"/><path d="M12 6.8v12.6"/></svg><strong>Ressources :</strong> quelques références.</li></ul>' +
-    '</div><div class="box"><h3>Les cinq sortes de cartes</h3><ul><li class="saviez"><i class="mk dot"></i><strong>Apprentissage :</strong> une chose à apprendre.</li><li class="action"><i class="mk dot"></i><strong>Bonne action du jour :</strong> un petit geste à faire dans la journée.</li><li class="reflexion"><i class="mk dot"></i><strong>Pour réfléchir :</strong> une idée qui invite à prendre un moment pour toi.</li><li class="pratique"><i class="mk dot"></i><strong>Bonne pratique :</strong> une habitude à adopter, comme une prière ou un dhikr.</li><li class="quiz"><i class="mk dot"></i><strong>Mini-quiz :</strong> une question avec des réponses à choisir.</li></ul></div>' +
-    '<div class="box"><h3>Les contenus</h3><p>Chaque carte donne sa source quand il y en a une. Les cartes marquées « À relire » attendent encore une vérification de leur référence.</p></div>' +
-    (PROTO ? '<div class="box"><h3>Aperçu</h3><label class="switch"><input type="checkbox" id="apercu"' + (etat.apercu ? " checked" : "") + '> Simuler un jour de Ramadan</label>' +
+    '<div class="box"><h3>Qu\'est-ce que Sirajy ?</h3><p>Sirajy est un petit site qui t\'accompagne pendant le mois de Ramadan. Chaque jour, tu peux découvrir une nouvelle carte avec un contenu court et facile à lire. Il peut s\'agir d\'un rappel, d\'une chose à apprendre ou d\'une petite action à mettre en pratique. Les cartes indiquent leurs sources lorsque c\'est pertinent.</p>' +
+    '</div><div class="box"><h3>À quoi ça sert ?</h3><p>À  proposer chaque jour quelque chose qui puisse t\'être utile dans ta pratique de l\'islam. Une petite action, une bonne habitude ou simplement un rappel auquel prendre le temps de réfléchir. Le but est de profiter du mois de Ramadan pour apprendre, progresser et prendre de bonnes habitudes avec l\'espoir de les conserver après ce mois.</p>' +
+    '</div><div class="box"><h3>Ce que tu peux faire</h3><ul><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7L7 17M17 7l1.7-1.7"/></svg><strong>Aujourd\'hui :</strong> découvrir la carte du jour.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="4"/><path d="M8 3v4M16 3v4M3.5 10.5h17"/></svg><strong>30 jours :</strong> parcourir le calendrier et relire les cartes passées.</li><li><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1.8v2.4"/><path d="M8.2 7.4 12 4.4l3.8 3"/><rect x="6.8" y="7.4" width="10.4" height="10" rx="3.2"/><path d="M12 7.4v10M9.4 21.6h5.2M10 17.4v4.2M14 17.4v4.2"/></g></svg><strong>Ramadan :</strong> retrouver quelques informations essentielles pour mieux comprendre ce mois.</li><li><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.8C10 5.2 7 4.7 3.8 5.2v12.6c3.2-.5 6.2 0 8.2 1.6 2-1.6 5-2.1 8.2-1.6V5.2c-3.2-.5-6.2 0-8.2 1.6z"/><path d="M12 6.8v12.6"/></svg><strong>Ressources :</strong> consulter les références et les ressources proposées.</li><li><svg class="mk" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="11.0" cy="3.4" r="1.55"/><circle cx="14.2" cy="4.3" r="1.88"/><circle cx="16.8" cy="7.4" r="1.34"/><circle cx="17.1" cy="11.3" r="1.36"/><circle cx="13.6" cy="14.1" r="1.89"/><circle cx="8.4" cy="14.5" r="1.52"/><circle cx="4.9" cy="12.3" r="1.23"/><circle cx="5.2" cy="8.6" r="1.78"/><circle cx="7.8" cy="5.1" r="1.72"/><path d="M12.6 15.2c1.6 2.2 2.4 4 1.8 6.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><strong>Dhikr :</strong> utiliser le compteur pour tes invocations.</li><li><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 3.2a9 9 0 1 0 5.3 13.6 7.4 7.4 0 0 1-5.3-13.6z"/></svg><strong>Mode sombre :</strong> passer du thème clair au thème sombre avec la lune.</li></ul>' +
+    '</div><div class="box"><h3>Les cinq sortes de cartes</h3><ul><li class="saviez"><i class="mk dot"></i><strong>Apprentissage :</strong> pour découvrir ou apprendre quelque chose.</li><li class="action"><i class="mk dot"></i><strong>Bonne action du jour :</strong> pour essayer de faire un petit geste bénéfique dans la journée.</li><li class="reflexion"><i class="mk dot"></i><strong>Pour réfléchir :</strong> pour prendre un moment et réfléchir à une idée.</li><li class="pratique"><i class="mk dot"></i><strong>Bonne pratique :</strong> pour découvrir ou adopter une habitude comme une prière ou un dhikr.</li><li class="quiz"><i class="mk dot"></i><strong>Mini-quiz :</strong> pour répondre à une question et tester tes connaissances.</li></ul></div>' +
+      (PROTO ? '<div class="box"><h3>Aperçu</h3><label class="switch"><input type="checkbox" id="apercu"' + (etat.apercu ? " checked" : "") + '> Simuler un jour de Ramadan</label>' +
     '<div class="row" style="margin-top:12px"><input class="range" id="jourApercu" type="range" min="1" max="' + NB + '" value="' + etat.jourApercu + '"' + (etat.apercu ? "" : " disabled") + ' aria-label="Jour simulé"><b id="valApercu">' + etat.jourApercu + '</b></div>' +
     '<p style="margin-top:10px;color:var(--muted);font-size:14px">Début de Ramadan configuré : ' + DEBUT[2] + '/' + (DEBUT[1] < 10 ? "0" : "") + DEBUT[1] + '/' + DEBUT[0] + ' (à confirmer).</p></div>' : '');
 }
